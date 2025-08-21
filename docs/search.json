@@ -1,0 +1,9 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Intro Data Science",
+    "section": "",
+    "text": "Reflections\n\nWhat is being a data scientist about?\n\nI think being a data scientist is about using all available data related to a particular subject in order to discover patterns and insights that can be used to make well informed decisions.\n\nSimilarities/differences: data scientists vs. statisticians\n\nSome differences I see between data scientists and statisticians are that data scientists have more of a background/knowledge in computer science than statisticians, who have more of a background/knowledge in math/stats. In all, I think data scientists come from a more interdisciplinary background than statisticians who mainly focus on statistics. Whereas data scientists tend to have background/knowledge in various domains such as computer science, math, stats, machine learning, etc. Some similarities between data scientists and statisticians are that they both analyze data in order to discover meaningful insights.\n\nHow do you view yourself relative to these areas?\n\nI am currently completing my Masters in Data Science and want to work directly in that domain, therefore I would consider myself more on the data science side.\n\n\n\n\nExploring Object\n\ny &lt;- density(iris$Petal.Width)\n\nWe’ll inspect the class, type, and structure of y, then plot it.\n\nclass(y)\n\n[1] \"density\"\n\ntypeof(y)\n\n[1] \"list\"\n\nstr(y)\n\nList of 8\n $ x         : num [1:512] -0.656 -0.648 -0.64 -0.633 -0.625 ...\n $ y         : num [1:512] 0.00161 0.00178 0.00197 0.00217 0.00239 ...\n $ bw        : num 0.252\n $ n         : int 150\n $ old.coords: logi FALSE\n $ call      : language density.default(x = iris$Petal.Width)\n $ data.name : chr \"iris$Petal.Width\"\n $ has.na    : logi FALSE\n - attr(*, \"class\")= chr \"density\"\n\n\n\nplot(y)"
+  }
+]

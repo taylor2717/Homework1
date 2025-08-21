@@ -1,0 +1,32 @@
+---
+title: "Intro Data Science"
+format: html
+editor: visual
+---
+
+# Reflections
+
+-   **What is being a data scientist about?**
+    -   I think being a data scientist is about using all available data related to a particular subject in order to discover patterns and insights that can be used to make well informed decisions.
+-   **Similarities/differences: data scientists vs. statisticians**
+    -   Some differences I see between data scientists and statisticians are that data scientists have more of a background/knowledge in computer science than statisticians, who have more of a background/knowledge in math/stats. In all, I think data scientists come from a more interdisciplinary background than statisticians who mainly focus on statistics. Whereas data scientists tend to have background/knowledge in various domains such as computer science, math, stats, machine learning, etc. Some similarities between data scientists and statisticians are that they both analyze data in order to discover meaningful insights.
+-   **How do you view yourself relative to these areas?**
+    -   I am currently completing my Masters in Data Science and want to work directly in that domain, therefore I would consider myself more on the data science side.
+
+# Exploring Object
+
+```{r}
+y <- density(iris$Petal.Width)
+```
+
+We’ll inspect the **class**, **type**, and **structure** of `y`, then plot it.
+
+```{r}
+class(y)
+typeof(y)
+str(y)
+```
+
+```{r, echo: false}
+plot(y)
+```
